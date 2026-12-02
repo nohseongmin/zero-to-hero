@@ -30,13 +30,18 @@ git clone https://github.com/nohseongmin/zero-to-hero.git
 flowchart TD
     A["Screenshot, sketch, or idea"] --> B["Choose the core action, priorities, and ending"]
     B --> C["Build one complete round"]
-    C --> D["Play the build and measure the busy scene"]
+    C --> P["Produce and import the art and sound for one encounter"]
+    P --> D["Play the build and measure the busy scene"]
     D --> E["Evaluator inspects a gameplay capture and gives visual feedback"]
     E --> F["Builder revises the scene and replays the same moment"]
     F --> G{"Evaluator compares both captures. Does the fix pass?"}
     G -->|Revise| F
-    G -->|Pass| H["Package and play the exported copy"]
-    H --> I{"Does the packaged round pass with the reviewed appearance?"}
+    G -->|Pass| S{"Does the in-game mix pass listening review?"}
+    S -->|Revise| M["Adjust the cue or mix and replay the same inputs"]
+    M --> S
+    S -->|Pass or intentionally silent| H["Package and play the exported copy"]
+    S -->|No listener| L["Deliver with audio review incomplete"]
+    H --> I{"Does the packaged round pass with the reviewed art and sound?"}
     I -->|Needs work| D
     I -->|Yes| J["Deliver the build, source, and comparison evidence"]
     E -->|Review unavailable| K["Deliver with visual review incomplete"]
@@ -45,6 +50,8 @@ flowchart TD
 
 For example, the evaluator might spot spray hiding a warning just before a boat hits a wave. The builder adjusts the effect, replays the same wave from the same camera, and returns both frames. The evaluator checks whether the warning is now visible in time. The handoff includes both captures and its verdict. A solo playtest can still produce a runnable build marked **visual review incomplete**.
 
-Community skills and external art tools are optional. Try them on one representative problem or asset and keep the result if it works in the game.
+For a driving game, the first finished encounter might be a car entering a wet corner. Produce the car and roadside art for the driving camera, then play the turn with the engine under load and tire noise rising as grip breaks. Judge the silhouette at playing size and listen for the instant the tires catch again. That encounter sets the direction for the remaining assets.
+
+Zero To Hero can use image and audio generation tools, original work, or compatible licensed assets. Pixel art, procedural graphics, and synthesized audio are valid creative choices. A build that still uses temporary graphics or sounds is a prototype. The handoff includes asset credits and a recording of the reviewed game mix unless the game is intentionally silent.
 
 Released under the [MIT License](LICENSE).
