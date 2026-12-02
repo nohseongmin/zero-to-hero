@@ -2,7 +2,7 @@
 
 Give your coding agent a screenshot, a sketch, or a one-line idea. It builds a small game you can play from start to finish, produces the art and sound for its central action, and tests the packaged build.
 
-![Concept illustration of a barge approaching a canal lock at dusk](docs/images/cover.webp)
+![A yellow tower crane lifts a steel beam beside the red steel frame of a building under construction](docs/images/cover.webp)
 
 *Original concept art for this guide. The gameplay captures below come from a separate playtest.*
 
@@ -84,7 +84,7 @@ The skill, README, and project-created illustrations and captures in this reposi
 
 | README image | Origin |
 | --- | --- |
-| Canal lock cover | Original AI-generated editorial illustration made for this repository. |
+| Steel construction site cover | Original AI-generated editorial illustration made for this repository. |
 | *Lock No. 4* comparison | Unedited gameplay screenshots from the project's visual-review trial, captured in Edge at 900 × 600. |
 
 For games you build with the skill, keep the license and attribution information for each third-party asset in the game's own credits. The repository's MIT license covers the materials distributed here. Assets brought in from a library, pack, or external service retain their applicable terms.
