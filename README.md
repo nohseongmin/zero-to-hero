@@ -43,6 +43,8 @@ flowchart TD
 
 The reviewer gets a player task and the running game. The builder gets observations it can reproduce. For example, if a warning disappears behind spray, the builder can replay that wave after adjusting the effect. A frame-time spike in the same scene calls for profiling before changing the art.
 
+The first playable scene also sets the game's visual direction. The agent picks a detail from the input that affects what the player sees and does. After playtesting, the reviewer looks at a frame with the title hidden and describes what they remember. That gives the builder a specific moment to refine while the game is still small.
+
 Community skills and external art tools are optional. The workflow tries them on one representative problem or asset and keeps the result if it works in the game. A second agent can review the build, a human can play it, or a solo agent can report its own playtest.
 
 Released under the [MIT License](LICENSE).
